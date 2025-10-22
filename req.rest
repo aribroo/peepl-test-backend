@@ -1,0 +1,33 @@
+GET http://localhost:8080/api/v1/clients
+
+###
+GET http://localhost:8080/api/v1/clients/8
+
+###
+POST http://localhost:8080/api/v1/clients
+Content-Type: application/json
+
+{
+  "name": "PT Contoh Indonesia",
+  "slug": "pt-contoh-indonesia",
+  "is_project": "1",
+  "self_capture": "0",
+  "client_prefix": "CI",
+  "client_logo": "logo.png",
+  "address": "Jl. Sudirman No. 123, Jakarta",
+  "phone_number": "081234567890",
+  "city": "Jakarta"
+}
+
+###
+PATCH http://localhost:8080/api/v1/clients/9
+Content-Type: application/json
+
+{
+  "name": "PT Contoh Indonesia",
+  "slug": "pt-contoh-indonesia",
+  "city": "Bandung"
+}
+
+###
+DELETE http://localhost:8080/api/v1/clients/8

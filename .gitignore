@@ -1,0 +1,54 @@
+# ----------------------------
+# Go
+# ----------------------------
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output of the go coverage tool
+*.out
+
+# Vendor directory
+/vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs and temporary files
+# ----------------------------
+*.log
+*.tmp
+
+# ----------------------------
+# Environment files
+# ----------------------------
+.env
+
+# ----------------------------
+# Docker
+# ----------------------------
+docker-compose.override.yml
+*.dockerignore
+
+# Optional: ignore Docker build output if exists
+bin/
